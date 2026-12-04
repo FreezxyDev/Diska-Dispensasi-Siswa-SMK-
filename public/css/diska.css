@@ -1,0 +1,183 @@
+  :root {
+    --warna-bg: #EBF4DD;
+    --warna-surface: #FFFFFF;
+    --warna-primer: #90AB8B;
+    --warna-aksen: #5A7863;
+    --warna-teks: #3B4953;
+    --warna-border: #D6E2CF;
+    --warna-hover: #4B6653;
+    --warna-input: #F8FBF4;
+    --bayangan-card: 0 10px 30px rgba(0,0,0,0.08);
+    --bayangan-input: 0 3px 10px rgba(0,0,0,0.05);
+    --radius-besar: 20px;
+    --radius-sedang: 14px;
+    --radius-kecil: 10px;
+    --transisi-halus: all 0.3s ease;
+  }
+
+  .page-wrap {
+    background: linear-gradient(135deg, #EBF4DD, #DDECD2);
+    min-height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+    border-radius: 16px;
+  }
+
+  .login-container {
+    width: 100%;
+    max-width: 400px;
+    background: var(--warna-surface);
+    padding: 40px;
+    border-radius: var(--radius-besar);
+    box-shadow: var(--bayangan-card);
+    border: 1px solid var(--warna-border);
+    transition: var(--transisi-halus);
+    box-sizing: border-box;
+  }
+
+  .login-container:hover {
+    transform: translateY(-3px);
+  }
+
+  .logo-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, var(--warna-primer), var(--warna-aksen));
+    border-radius: 50%;
+    border: 4px solid var(--warna-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-icon i {
+    font-size: 30px;
+    color: #fff;
+  }
+
+  .logo-name {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--warna-aksen);
+    margin-top: 14px;
+    margin-bottom: 0;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .logo-sub {
+    font-size: 13px;
+    text-align: center;
+    color: #6B7280;
+    margin-top: 5px;
+    margin-bottom: 0;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .judul {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--warna-teks);
+    margin: 22px 0 20px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .field {
+    margin-bottom: 16px;
+  }
+
+  .field label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--warna-teks);
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .input-wrap {
+    position: relative;
+  }
+
+  .input-wrap i {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 17px;
+    color: var(--warna-primer);
+    pointer-events: none;
+  }
+
+  .input-wrap input {
+    width: 100%;
+    padding: 13px 13px 13px 40px;
+    border-radius: var(--radius-sedang);
+    border: 1px solid var(--warna-border);
+    background-color: var(--warna-input);
+    box-shadow: var(--bayangan-input);
+    font-size: 14px;
+    color: var(--warna-teks);
+    transition: var(--transisi-halus);
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    outline: none;
+  }
+
+  .input-wrap input:focus {
+    border-color: var(--warna-primer);
+    box-shadow: 0 0 0 4px rgba(144,171,139,0.2);
+    background-color: #fff;
+  }
+
+  .tmbl-login {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, var(--warna-primer), var(--warna-aksen));
+    color: white;
+    border: none;
+    border-radius: var(--radius-sedang);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transisi-halus);
+    box-shadow: 0 8px 20px rgba(90,120,99,0.2);
+    margin-top: 6px;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .tmbl-login:hover {
+    background: var(--warna-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(90,120,99,0.3);
+  }
+
+  .switch-link {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--warna-teks);
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .switch-link a {
+    color: var(--warna-aksen);
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .switch-link a:hover {
+    text-decoration: underline;
+  }
+
+  .footer-text {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 12px;
+    color: #9CA3AF;
+    font-family: 'Segoe UI', sans-serif;
+  }
